@@ -1,0 +1,246 @@
+{
+  "number": 1,
+  "title": "Don't Say I Do",
+  "hook_text": "She has 3 seconds to say I do",
+  "synopsis": "Amara is about to marry billionaire Julian Vale. A waitress slips her a warning - and Amara discovers the waitress is Julian's first wife, presumed drowned. At the altar, Julian knows.",
+  "shots": [
+    {
+      "id": "E1-S01",
+      "beat": "hook",
+      "duration_sec": 3,
+      "location_id": "estate",
+      "character_ids": [
+        "amara"
+      ],
+      "camera": "extreme close-up, eye level, 85mm",
+      "action": "Amara at the altar, eyes wet, lips parted, about to answer",
+      "dialogue": [
+        {
+          "character_id": "amara",
+          "text": "I... don't.",
+          "emotion": "terrified"
+        }
+      ],
+      "on_screen_text": "",
+      "sound": "organ music cuts out, a single gasp",
+      "image_prompt": "extreme close-up, eye level, 85mm. Amara, Black woman, 27, warm brown skin, high cheekbones, large dark expressive eyes, natural curly hair pinned up with loose curls framing her face, small gold hoop earrings, slim build, wearing fitted ivory silk wedding gown with thin straps and a long veil. Amara's face fills the frame, a tear on her cheek, veil edges glowing in backlight, blurred guests behind. Setting: grand lakeside mansion ballroom, white flowers, tall arched windows over a dark lake, crystal chandeliers, rows of guests' chairs. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Slow push-in on her eyes as a tear rolls down; she swallows and her lips part to speak. Tense, frozen moment.",
+      "animate": true
+    },
+    {
+      "id": "E1-S02",
+      "beat": "setup",
+      "duration_sec": 5,
+      "location_id": "suite",
+      "character_ids": [
+        "amara"
+      ],
+      "camera": "medium shot, mirror reflection, 35mm",
+      "action": "Amara adjusts her veil in the mirror, smiling but shaky",
+      "dialogue": [
+        {
+          "character_id": "amara",
+          "text": "Three months ago I was pouring his coffee.",
+          "emotion": "nervous joy"
+        }
+      ],
+      "on_screen_text": "3 HOURS EARLIER",
+      "sound": "soft string music, distant chatter",
+      "image_prompt": "medium shot, mirror reflection, 35mm. Amara, Black woman, 27, warm brown skin, high cheekbones, large dark expressive eyes, natural curly hair pinned up with loose curls framing her face, small gold hoop earrings, slim build, wearing fitted ivory silk wedding gown with thin straps and a long veil. Amara seen in the bulb-lit oval mirror, hands lifting her veil, a small nervous smile. Setting: cream bridal dressing room, large oval mirror ringed with bulbs, scattered roses, open window with lace curtains moving. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Static camera; she lowers the veil slowly and exhales, smile fading for a second.",
+      "animate": false
+    },
+    {
+      "id": "E1-S03",
+      "beat": "setup",
+      "duration_sec": 5,
+      "location_id": "suite",
+      "character_ids": [
+        "julian"
+      ],
+      "camera": "medium close-up, slight low angle, 50mm",
+      "action": "Julian leans in the doorway, adoring",
+      "dialogue": [
+        {
+          "character_id": "julian",
+          "text": "You're the only honest thing I've ever had.",
+          "emotion": "tender"
+        }
+      ],
+      "on_screen_text": "",
+      "sound": "door creak",
+      "image_prompt": "medium close-up, slight low angle, 50mm. Julian, white man, 38, tall, sharp jawline, short dark-blond hair swept back, pale grey eyes, faint scar through his left eyebrow, clean-shaven, wearing tailored midnight-navy tuxedo, black silk bow tie, silver cufflinks. Julian leaning on the white door frame, soft smile, eyes fixed on someone off-camera, warm window light. Setting: cream bridal dressing room, large oval mirror ringed with bulbs, scattered roses, open window with lace curtains moving. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Slow push-in as he smiles and tilts his head; his eyes drop for a beat, unreadable.",
+      "animate": true
+    },
+    {
+      "id": "E1-S04",
+      "beat": "escalation",
+      "duration_sec": 5,
+      "location_id": "estate",
+      "character_ids": [
+        "celeste"
+      ],
+      "camera": "medium shot, eye level, 50mm",
+      "action": "A waitress with a tray of champagne stares straight at the camera",
+      "dialogue": [],
+      "on_screen_text": "",
+      "sound": "glasses clinking, music drops low",
+      "image_prompt": "medium shot, eye level, 50mm. Celeste, Latina woman, 34, olive skin, sharp green eyes, long black hair in a tight low bun, thin pale scar along her right jawline, no makeup, wearing black catering waitress uniform with white collar and a small silver name tag reading nothing. Celeste holding a silver tray of champagne flutes among the wedding chairs, staring directly into the lens, face blank. Setting: grand lakeside mansion ballroom, white flowers, tall arched windows over a dark lake, crystal chandeliers, rows of guests' chairs. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Handheld drift toward her; she does not blink, then slowly lowers the tray.",
+      "animate": true
+    },
+    {
+      "id": "E1-S05",
+      "beat": "escalation",
+      "duration_sec": 5,
+      "location_id": "estate",
+      "character_ids": [
+        "amara",
+        "celeste"
+      ],
+      "camera": "close-up over-the-shoulder, 50mm",
+      "action": "Celeste presses a folded note into Amara's hand as she passes",
+      "dialogue": [
+        {
+          "character_id": "celeste",
+          "text": "Read it. Alone.",
+          "emotion": "urgent whisper"
+        }
+      ],
+      "on_screen_text": "",
+      "sound": "heartbeat thump",
+      "image_prompt": "close-up over-the-shoulder, 50mm. Amara, Black woman, 27, warm brown skin, high cheekbones, large dark expressive eyes, natural curly hair pinned up with loose curls framing her face, small gold hoop earrings, slim build, wearing fitted ivory silk wedding gown with thin straps and a long veil; Celeste, Latina woman, 34, olive skin, sharp green eyes, long black hair in a tight low bun, thin pale scar along her right jawline, no makeup, wearing black catering waitress uniform with white collar and a small silver name tag reading nothing. Celeste's hand pressing a small folded cream note into Amara's gloved palm, Amara's face in soft focus behind. Setting: grand lakeside mansion ballroom, white flowers, tall arched windows over a dark lake, crystal chandeliers, rows of guests' chairs. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Slow tilt from the hands up to Amara's confused face as Celeste walks out of frame.",
+      "animate": true
+    },
+    {
+      "id": "E1-S06",
+      "beat": "escalation",
+      "duration_sec": 5,
+      "location_id": "suite",
+      "character_ids": [],
+      "camera": "extreme close-up insert, top-down, 100mm macro",
+      "action": "The note in shaking hands",
+      "dialogue": [],
+      "on_screen_text": "\"HE DID THIS TO ME TOO. DON'T SAY I DO.\"",
+      "sound": "paper rustle, silence",
+      "image_prompt": "extreme close-up insert, top-down, 100mm macro. A small handwritten cream note on ivory silk, ink smudged, a single drop of water on the paper, delicate fingers holding its edge. Setting: cream bridal dressing room, large oval mirror ringed with bulbs, scattered roses, open window with lace curtains moving. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Very slow push-in on the paper.",
+      "animate": false
+    },
+    {
+      "id": "E1-S07",
+      "beat": "escalation",
+      "duration_sec": 5,
+      "location_id": "suite",
+      "character_ids": [
+        "amara"
+      ],
+      "camera": "close-up, eye level, 85mm",
+      "action": "Amara reads, the color draining from her face",
+      "dialogue": [
+        {
+          "character_id": "amara",
+          "text": "Who are you?",
+          "emotion": "shaken"
+        }
+      ],
+      "on_screen_text": "",
+      "sound": "high string sting",
+      "image_prompt": "close-up, eye level, 85mm. Amara, Black woman, 27, warm brown skin, high cheekbones, large dark expressive eyes, natural curly hair pinned up with loose curls framing her face, small gold hoop earrings, slim build, wearing fitted ivory silk wedding gown with thin straps and a long veil. Amara staring down at something in her hands, mouth open, mirror bulbs glowing behind her. Setting: cream bridal dressing room, large oval mirror ringed with bulbs, scattered roses, open window with lace curtains moving. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Static; her breathing quickens and her eyes lift toward the window in fear.",
+      "animate": false
+    },
+    {
+      "id": "E1-S08",
+      "beat": "twist",
+      "duration_sec": 5,
+      "location_id": "suite",
+      "character_ids": [
+        "amara"
+      ],
+      "camera": "medium shot, 35mm",
+      "action": "Amara grabs her phone and searches a name",
+      "dialogue": [],
+      "on_screen_text": "JULIAN VALE - WIFE",
+      "sound": "phone keyboard taps",
+      "image_prompt": "medium shot, 35mm. Amara, Black woman, 27, warm brown skin, high cheekbones, large dark expressive eyes, natural curly hair pinned up with loose curls framing her face, small gold hoop earrings, slim build, wearing fitted ivory silk wedding gown with thin straps and a long veil. Amara sitting on the edge of a cream armchair in her gown, phone lit in her hands, face lit blue by the screen. Setting: cream bridal dressing room, large oval mirror ringed with bulbs, scattered roses, open window with lace curtains moving. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Slow push-in as she scrolls, then freezes and covers her mouth with her hand.",
+      "animate": true
+    },
+    {
+      "id": "E1-S09",
+      "beat": "twist",
+      "duration_sec": 5,
+      "location_id": "suite",
+      "character_ids": [],
+      "camera": "extreme close-up insert of phone screen, 100mm",
+      "action": "Old news headline with the waitress's face",
+      "dialogue": [],
+      "on_screen_text": "\"HEIRESS CELESTE VALE PRESUMED DROWNED\" - 5 YEARS AGO",
+      "sound": "low boom",
+      "image_prompt": "extreme close-up insert of phone screen, 100mm. A smartphone screen showing an old online news article with a black-and-white photo of a woman with a tight bun and a scar on her jaw, ivory silk dress fabric around the phone. Setting: cream bridal dressing room, large oval mirror ringed with bulbs, scattered roses, open window with lace curtains moving. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Very slow push-in on the photo.",
+      "animate": false
+    },
+    {
+      "id": "E1-S10",
+      "beat": "climax",
+      "duration_sec": 5,
+      "location_id": "estate",
+      "character_ids": [
+        "julian",
+        "amara"
+      ],
+      "camera": "two-shot, profile, 50mm",
+      "action": "At the altar, Julian takes her hands",
+      "dialogue": [
+        {
+          "character_id": "julian",
+          "text": "Ready, my love?",
+          "emotion": "calm"
+        }
+      ],
+      "on_screen_text": "",
+      "sound": "organ music swells",
+      "image_prompt": "two-shot, profile, 50mm. Julian, white man, 38, tall, sharp jawline, short dark-blond hair swept back, pale grey eyes, faint scar through his left eyebrow, clean-shaven, wearing tailored midnight-navy tuxedo, black silk bow tie, silver cufflinks; Amara, Black woman, 27, warm brown skin, high cheekbones, large dark expressive eyes, natural curly hair pinned up with loose curls framing her face, small gold hoop earrings, slim build, wearing fitted ivory silk wedding gown with thin straps and a long veil. Julian and Amara facing each other in profile at a flower arch, he holds both her hands, guests blurred behind, lake glittering through the windows. Setting: grand lakeside mansion ballroom, white flowers, tall arched windows over a dark lake, crystal chandeliers, rows of guests' chairs. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Slow orbit around the couple; Amara's hands tremble in his as he tightens his grip.",
+      "animate": true
+    },
+    {
+      "id": "E1-S11",
+      "beat": "cliffhanger",
+      "duration_sec": 5,
+      "location_id": "estate",
+      "character_ids": [
+        "julian"
+      ],
+      "camera": "extreme close-up, slight high angle, 85mm",
+      "action": "Julian leans to her ear, smile gone",
+      "dialogue": [
+        {
+          "character_id": "julian",
+          "text": "She told you, didn't she?",
+          "emotion": "cold"
+        }
+      ],
+      "on_screen_text": "",
+      "sound": "all music cuts, one heartbeat",
+      "image_prompt": "extreme close-up, slight high angle, 85mm. Julian, white man, 38, tall, sharp jawline, short dark-blond hair swept back, pale grey eyes, faint scar through his left eyebrow, clean-shaven, wearing tailored midnight-navy tuxedo, black silk bow tie, silver cufflinks. Julian's face very close, leaning in to whisper, his smile gone, grey eyes hard, veil lace blurred in the foreground. Setting: grand lakeside mansion ballroom, white flowers, tall arched windows over a dark lake, crystal chandeliers, rows of guests' chairs. cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+      "motion_prompt": "Slow push-in as he leans to whisper; his smile disappears completely. Hold on his cold eyes.",
+      "animate": true
+    }
+  ],
+  "cliffhanger": "Julian whispers 'She told you, didn't she?' - he knows Celeste is here.",
+  "next_episode_tease": "Part 2: the boathouse holds the truth.",
+  "post_caption": "Would you still say 'I do'? 👀 Part 2 tomorrow.",
+  "hashtags": [
+    "microdrama",
+    "shortdrama",
+    "plottwist",
+    "weddingdrama",
+    "billionaire",
+    "storytime"
+  ]
+}

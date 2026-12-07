@@ -1,0 +1,98 @@
+# =====================================================================
+#  AI MICRO DRAMA STUDIO - settings
+#  You can change everything here without touching the code.
+# =====================================================================
+
+# ---------- Story writer (Claude) ----------
+writer:
+  model: claude-opus-5-5          # the model that writes the story and prompts
+  effort: high                    # low | medium | high  (higher = better story, more tokens)
+  max_tokens: 32000
+
+# ---------- Episode format ----------
+format:
+  aspect_ratio: "9:16"            # vertical for TikTok / Reels / Shorts
+  episode_length_sec: 60          # target length of one episode
+  shot_length_sec: 5              # the length of one generated clip (5 is cheapest)
+  max_animated_shots: 8           # cap on paid video clips per episode
+  language: English
+
+# ---------- Look of the show ----------
+style:
+  # Added to EVERY image prompt so all shots look like one show.
+  # Claude writes a style for each series; this is only used if it doesn't.
+  default_look: >-
+    cinematic vertical film still, shot on 35mm anamorphic, moody high-contrast
+    lighting, shallow depth of field, rich teal-and-amber color grade, film grain,
+    photorealistic, ultra detailed skin texture
+  negative: >-
+    no text, no watermark, no logo, no extra fingers, no deformed hands,
+    no cartoon, no 3d render, no blurry faces
+
+# ---------- Higgsfield models ----------
+# Model IDs and argument names change over time. Open https://cloud.higgsfield.ai,
+# open the model you want, and copy its ID and argument names here.
+# Inside "args", these words are filled in for you:
+#   {prompt} {image_url} {aspect_ratio} {duration} {seed}
+# Run  `python -m microdrama check-models`  to test each model once.
+higgsfield:
+  # 1) Character sheets and location plates (made once per series, then reused).
+  cast_image:
+    model: bytedance/seedream/v4/text-to-image
+    args:
+      prompt: "{prompt}"
+      aspect_ratio: "{aspect_ratio}"
+      resolution: "2K"
+    credits_per_call: 2           # put the real number from your Higgsfield plan here
+
+  # 2) One keyframe image per shot, locked to the character sheets.
+  #    reference_arg = the argument that takes a list of reference image URLs.
+  #    Set it to "" if your model has no reference input.
+  keyframe_image:
+    model: bytedance/seedream/v4/edit
+    reference_arg: image_urls
+    args:
+      prompt: "{prompt}"
+      aspect_ratio: "{aspect_ratio}"
+      resolution: "2K"
+    credits_per_call: 2
+
+  # 3) DRAFT video: cheap test clips to check motion before paying for the final.
+  draft_video:
+    model: bytedance/seedance/v1/lite/image-to-video
+    args:
+      prompt: "{prompt}"
+      image_url: "{image_url}"
+      duration: "{duration}"
+      resolution: "480p"
+    credits_per_call: 4
+
+  # 4) FINAL video: made only for shots you approved.
+  final_video:
+    model: bytedance/seedance/v1/pro/image-to-video
+    args:
+      prompt: "{prompt}"
+      image_url: "{image_url}"
+      duration: "{duration}"
+      resolution: "1080p"
+    credits_per_call: 15
+
+# ---------- Credit saver ----------
+budget:
+  max_credits_per_episode: 200    # the tool stops before going over this
+  ask_before_spending: true       # shows the cost and asks "yes/no" first
+  skip_drafts: false              # true = go straight to final video (cheaper, riskier)
+
+# ---------- Final edit (free, done on your computer with ffmpeg) ----------
+edit:
+  width: 1080
+  height: 1920
+  fps: 30
+  burn_captions: true             # dialogue subtitles on screen
+  keep_clip_audio: false          # true = keep sound the video model made (if your model makes audio)
+  hook_text_seconds: 2.5          # how long the hook text stays at the start
+  end_card_seconds: 2.5           # "TO BE CONTINUED" card at the end
+  end_card_text: "TO BE CONTINUED..."
+  music_file: ""                  # optional: path to a music .mp3 you own the rights to
+  music_volume: 0.25
+  font_file: ""                   # optional: path to a .ttf font for captions

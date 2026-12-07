@@ -1,0 +1,80 @@
+{
+  "title": "The Second Wife",
+  "logline": "On her wedding day, a waitress learns her billionaire groom's first wife isn't dead - she's serving the champagne.",
+  "genre": "romantic thriller",
+  "tone": "glamorous, paranoid, high-stakes",
+  "visual_style": "cinematic vertical film still, 35mm anamorphic, golden hour light through tall windows, deep shadows, teal-and-amber grade, soft film grain, photorealistic",
+  "central_question": "Is Julian a killer, or is the 'dead' wife the one running the con?",
+  "characters": [
+    {
+      "id": "amara",
+      "name": "Amara",
+      "role": "heroine, the bride",
+      "age": 27,
+      "look": "Black woman, 27, warm brown skin, high cheekbones, large dark expressive eyes, natural curly hair pinned up with loose curls framing her face, small gold hoop earrings, slim build",
+      "wardrobe": "fitted ivory silk wedding gown with thin straps and a long veil",
+      "personality": "proud, quick, fiercely loyal, hates being pitied",
+      "secret": "She knows Julian paid off her mother's debts before he proposed",
+      "voice": "low, steady, cracks when angry"
+    },
+    {
+      "id": "julian",
+      "name": "Julian Vale",
+      "role": "the groom - charming or monstrous",
+      "age": 38,
+      "look": "white man, 38, tall, sharp jawline, short dark-blond hair swept back, pale grey eyes, faint scar through his left eyebrow, clean-shaven",
+      "wardrobe": "tailored midnight-navy tuxedo, black silk bow tie, silver cufflinks",
+      "personality": "magnetic, controlled, never raises his voice",
+      "secret": "He was on the boat the night Celeste 'drowned'",
+      "voice": "soft, warm, every word measured"
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste",
+      "role": "the first wife, presumed dead",
+      "age": 34,
+      "look": "Latina woman, 34, olive skin, sharp green eyes, long black hair in a tight low bun, thin pale scar along her right jawline, no makeup",
+      "wardrobe": "black catering waitress uniform with white collar and a small silver name tag reading nothing",
+      "personality": "cold, precise, frightened underneath",
+      "secret": "She faked her death - but not for the reason she claims",
+      "voice": "whisper-quiet, clipped"
+    }
+  ],
+  "locations": [
+    {
+      "id": "estate",
+      "name": "Vale estate ballroom",
+      "look": "grand lakeside mansion ballroom, white flowers, tall arched windows over a dark lake, crystal chandeliers, rows of guests' chairs"
+    },
+    {
+      "id": "suite",
+      "name": "Bridal suite",
+      "look": "cream bridal dressing room, large oval mirror ringed with bulbs, scattered roses, open window with lace curtains moving"
+    },
+    {
+      "id": "dock",
+      "name": "Boathouse dock",
+      "look": "old wooden boathouse on a black lake at dusk, single hanging lantern, mist on the water, a small white boat tied up"
+    }
+  ],
+  "episodes": [
+    {
+      "number": 1,
+      "title": "Don't Say I Do",
+      "summary": "A note from a waitress tells Amara her groom did this before. The waitress is his 'drowned' first wife.",
+      "cliffhanger": "At the altar, Julian whispers: 'She told you, didn't she?'"
+    },
+    {
+      "number": 2,
+      "title": "The Boathouse",
+      "summary": "Amara flees to meet Celeste at the boathouse; Celeste shows proof Julian pushed her overboard.",
+      "cliffhanger": "Julian's voice from the dark: 'Ask her about the insurance money.'"
+    },
+    {
+      "number": 3,
+      "title": "Two Wives, One Lie",
+      "summary": "Amara plays both sides and discovers Celeste and Julian planned the first 'death' together - and now she's the mark.",
+      "cliffhanger": "Amara's own mother walks in holding the marriage contract."
+    }
+  ]
+}
